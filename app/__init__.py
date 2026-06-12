@@ -16,5 +16,6 @@ def create_app(config_name='default'):
 
     from app.routes.auth import auth_bp
     app.register_blueprint(auth_bp)
-
+    from app.routes.views import views_bp
+    app.register_blueprint(views_bp)
     return app
